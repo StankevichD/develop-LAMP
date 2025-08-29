@@ -1,0 +1,76 @@
+h1 {border: 5px solid red; }
+.AllGrid{
+    display: flex;
+    background-color: azure;
+}
+.leftMenu{
+    display: flex;
+    flex-direction: column;
+    height: 1145px;
+    margin-right: 2px;
+    justify-content: flex-start;
+}
+.NameMenu{
+    font-size: 32px;
+    padding: 5px;
+}
+.PointMenu{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 3px;
+    display: flex;
+    width: 200px;
+    height: 25px;
+    margin-bottom: 8px;
+}
+.KanbanGrid{
+    border: 2px solid black;
+    display: flex;
+    gap: 2px;
+    position: relative;
+    flex: 1;
+}
+.NameStage{
+    background-color: aquamarine;
+    height: 3%;
+    border: 1px solid aqua;
+    border-radius: 10px;
+    display: flex;
+}
+.stage{
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 1145px;
+    position: relative;
+    box-sizing: border-box;
+}
+.deal{
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    border: 2px solid blanchedalmond;
+    margin-top: 2px;
+}
+.DealName{
+    padding: 2px;
+    background-color: rosybrown;
+    border-radius: 2px;
+}
+.HeaderMenu{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.PointMenuHeader{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 3px;
+    display: flex;
+    width: 200px;
+    height: 35px;
+    margin: 8px;
+}
